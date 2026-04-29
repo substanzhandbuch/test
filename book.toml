@@ -1,0 +1,21 @@
+[book]
+title = "Das Substanzhandbuch"
+authors = ["eve&rave Schweiz"]
+language = "de"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = ""
+edit-url-template = ""
+site-url = "/"
+additional-css = []
+additional-js = []
+
+[output.html.search]
+enable = true
