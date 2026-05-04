@@ -12,7 +12,6 @@ Arzneimittel und Drogen werden unter dem Begriff «Substanzen» zusammengefasst.
 Es gibt einige Stellen, die ein tiefes Verständnis von Biochemie in unserem Körper verlangen. Diese Abschnitte wurden detaillierter beschrieben, um Lesern unterschiedlichen Hintergrunds ein vertieftes Bild zu liefern. Der grösste (und wichtigste) Teil ist jedoch so formuliert, dass auch Laien ihn verstehen können.
 
 **Was ist das Serotonin-Syndrom konkret**
-Beim SS handelt es sich um ein seltenes Syndrom (Komplex aus Symptomen gleicher Ursache), welches durch eine serotonerge Überaktivität aufgrund serotonerger Substanzen ausgelöst wird. Das Syndrom ist potenziell lebensbedrohlich. Milde Fälle können mit Absetzen der verursachenden Substanzen respektive Medikamenten unter Überwachung im Krankenhaus behandelt werden. In schweren Fällen benötigen Betroffene intensivmedizinische Behandlung.
 
 Grundsätzlich können alle Altersgruppen betroffen sein, jedoch scheint es gehäuft bei Personen vorzukommen, die Antidepressiva einnehmen. Das Problem ist, dass das SS selbst von ärztlichem Fachpersonal kaum erkannt wird und es milde bis ausgeprägte Fälle gibt. Ebenso sind die Symptome teilweise unspezifisch und können auf mehrere Diagnosen zutreffen.
 
